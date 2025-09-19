@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #131212;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-y: auto;
+}
+
+hr {
+    margin: 20px 40px;
+    border: 0;
+    outline: 0;
+    border: 1px solid #5e5e5e50;
+}
+
+.fa-google {
+    background: conic-gradient(from -45deg, #ea4335 110deg, #4285f4 90deg 180deg, #34a853 180deg 270deg, #fbbc05 270deg) 73% 55%/150% 150% no-repeat;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+.signup-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.signup-details {
+    width: 300px;
+    min-height: 100vh;
+}
+
+.spot-icon {
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+.spot-icon a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.signup-details h1 {
+    font-size: 32px;
+    color: #fff;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.email {
+    float: left;
+    width: 100%;
+}
+
+.email label {
+    color: #fff;
+    margin-top: 20px;
+    float: left;
+    font-weight: bold;
+    font-size: 12.5px;
+}
+
+.email input {
+    width: 100%;
+    padding: 15px 20px;
+    margin-top: 9px;
+    background: transparent;
+    border: solid 1px #6b6969;
+    border-radius: 3px;
+    color: #fff;
+}
+
+.email p a {
+    text-decoration: underline;
+    color: rgb(94, 238, 94);
+}
+
+.email p {
+    margin-top: 10px;
+    float: left;
+    font-size: 13px;
+    color: #fff;
+}
+
+.email button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    border-radius: 30px;
+    color: #000;
+    font-weight: bold;
+    background: rgb(86, 238, 86);
+    border: none;
+    font-size: 16px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+.email button:hover {
+    background: rgb(132, 241, 132);
+}
+
+/* --- Social Buttons --- */
+.email-buttons {
+    float: left;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.email-buttons ul {
+    list-style: none;
+    padding: 0;
+}
+
+.email-buttons ul li button {
+    background: transparent;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 30px;
+    margin-bottom: 10px;
+    border: solid 1px #6b6969;
+    font-size: 15px;
+    width: 100%;
+    padding: 14px;
+    cursor: pointer;
+}
+
+.email-buttons ul li button i {
+    float: left;
+    margin-left: 10px;
+    font-size: 20px;
+}
+
+.email-buttons ul li button:hover {
+    border-color: #fff;
+}
+
+/* --- Footer --- */
+.footer-signup p {
+    margin-top: 40px;
+    color: #b4b2b2;
+    font-size: 16px;
+}
+.footer-signup p a {
+    text-decoration: underline;
+    color: #fff;
+}
+.footer-signup span p {
+    font-size: 12px;
+    margin-top: 25px;
+}
+.footer-signup span p a {
+    text-decoration: underline;
+    color: #b4b2b2;
+}
+.email input::placeholder {
+    font-size: 15px;
+    color: #adacac;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .signup-details {
+    width: 80%;
+    min-height: auto;
+  }
+  .signup-details h1 {
+    font-size: 26px;
+  }
+  .email input,
+  .email button,
+  .email-buttons ul li button {
+    font-size: 14px;
+    padding: 12px;
+  }
+  .footer-signup p {
+    font-size: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .signup-details {
+    width: 100%;
+    margin: 0 10px;
+  }
+  .signup-details h1 {
+    font-size: 22px;
+  }
+  .spot-icon {
+    font-size: 20px;
+  }
+  .email label {
+    font-size: 11px;
+  }
+  .email input {
+    padding: 12px;
+    font-size: 13px;
+  }
+  .email button {
+    font-size: 14px;
+    padding: 12px;
+  }
+  .email-buttons ul li button {
+    font-size: 13px;
+    padding: 12px;
+  }
+  .footer-signup p {
+    font-size: 12px;
+  }
+}
